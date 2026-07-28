@@ -1,0 +1,11 @@
+{
+  "all_weak_null_positive": true,
+  "n_interventions": 5,
+  "pearson_p": 0.33653969959923563,
+  "pearson_r": 0.5502731522381971,
+  "positive_controls_above_weak_null": true,
+  "positive_vs_weak_null_median_separation": 1.6657192707061768,
+  "spearman_asymptotic_p": 0.7405819415910722,
+  "spearman_exact_permutation_p": 0.7355371900826446,
+  "spearman_rho": 0.20519567041703082
+}

@@ -1,0 +1,8 @@
+intervention,male_lifespan_effect,female_lifespan_effect,primary_source,expected_role,notes
+Control,0,0,contemporaneous control,reference,Reference level
+17aE2,19,1,https://doi.org/10.1111/acel.12170,weak/null female effect,14.4 ppm from 4 months; female effect treated as biologically negligible
+Cana,14,1,https://doi.org/10.1172/jci.insight.140019,weak/null female effect,180 ppm; primary report found male but not female lifespan extension
+Aca,22,5,https://doi.org/10.1111/acel.12170,weak/null female effect,1000 ppm from 4 months
+Rapa,13,21,https://doi.org/10.1111/acel.12194,positive female control,14 ppm literature-matched value used by Greenfield et al. Table 1
+CR,33,40,https://doi.org/10.1093/gerona/glq155,positive female control,40 percent dietary restriction; source-study design differs and is a sensitivity limitation
+

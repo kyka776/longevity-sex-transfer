@@ -1,0 +1,23 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+*.py[cod]
+
+# Source workbooks and upstream repositories are never published.
+data/raw/**
+!data/raw/.gitkeep
+upstream/**
+!upstream/README.md
+
+# Rebuildable intermediate matrices and model binaries.
+data/processed/**
+!data/processed/.gitkeep
+results/models/*.json
+results/models/*.ubj
+
+# Notebook execution state.
+.ipynb_checkpoints/

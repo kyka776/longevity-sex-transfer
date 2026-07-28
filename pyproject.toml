@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longevity-sex-transfer"
+version = "0.1.0"
+description = "Frozen male-to-female transfer test for longevity-intervention metabolomics"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+authors = [{name = "Kyka776"}]
+dependencies = [
+  "joblib==1.5.1",
+  "matplotlib==3.10.5",
+  "numpy==2.3.5",
+  "openpyxl==3.1.5",
+  "pandas==2.2.3",
+  "scikit-learn==1.7.1",
+  "scipy==1.16.1",
+  "seaborn==0.13.2",
+  "xgboost==3.0.4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "build==1.3.0",
+  "ipykernel==6.30.1",
+  "nbclient==0.10.2",
+  "nbformat==5.10.4",
+  "pytest==8.4.1",
+]
+
+[project.scripts]
+longevity-transfer = "longevity_transfer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

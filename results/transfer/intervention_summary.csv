@@ -1,0 +1,6 @@
+intervention,predicted_effect,tissue_min,tissue_max,positive_tissues,observed_female_effect,female_lifespan_effect,expected_role,primary_source
+17aE2,5.228023529,2.486281395,8.797532082,6,1,1,weak/null female effect,https://doi.org/10.1111/acel.12170
+Aca,5.707361221,0.9530344009,10.73044872,6,5,5,weak/null female effect,https://doi.org/10.1111/acel.12170
+CR,11.88000298,3.388778687,18.20152855,6,40,40,positive female control,https://doi.org/10.1093/gerona/glq155
+Cana,7.510498047,0.5775909424,11.23177719,6,1,1,weak/null female effect,https://doi.org/10.1172/jci.insight.140019
+Rapa,2.866158009,-1.894170761,5.747730255,5,21,21,positive female control,https://doi.org/10.1111/acel.12194

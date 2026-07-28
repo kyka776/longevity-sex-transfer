@@ -1,0 +1,7 @@
+tissue,n_samples,n_male,n_female,n_features,zero_fraction,duplicate_sample_ids,duplicate_animal_keys,imputed_sample_ids,inferred_sex_labels,injection_order_sex_p,min_group_n,max_group_n,assays
+Gonadal,176,94,82,608,0.01342890251,0,0,0,0,,9,25,negCSH;posCSH;posHILIC
+Inguinal,176,94,82,762,0.0386095204,0,0,0,0,,9,25,negCSH;posCSH;posHILIC
+Kidney,172,92,80,946,0.05587172427,0,0,0,1,0.1329083228,9,25,CSHneg;CSHpos;GC;HILICpos
+Liver,177,95,82,577,0.02660360916,0,0,0,1,,11,26,"CSH, ESI neg;CSH, ESI pos;GC, EI pos;HILIC, ESI pos"
+Muscle,143,86,57,1048,0.01405274115,0,0,0,0,0.5876902265,7,23,"CSH, ESI neg;CSH, ESI pos;GC-TOF, EI pos;HILIC, ESI pos"
+Plasma,176,94,82,1038,0.04882641443,0,0,1,0,0.6319620494,11,25,GC-TOF MS;negCSH;negHILIC;posCSH;posHILIC

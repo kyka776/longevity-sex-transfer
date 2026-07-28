@@ -1,0 +1,15 @@
+{
+  "classification": "LIMITATION_OR_FALSIFICATION",
+  "conclusion_en": "The preregistered conditions for a strong specificity claim were not all met; the result is a limitation/falsification test, not validation of a female longevity biomarker.",
+  "conclusion_ru": "\u041d\u0435 \u0432\u0441\u0435 \u0437\u0430\u0440\u0430\u043d\u0435\u0435 \u0437\u0430\u0434\u0430\u043d\u043d\u044b\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u044f \u0441\u0438\u043b\u044c\u043d\u043e\u0433\u043e specificity claim \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u044b; \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442 \u0441\u043b\u0435\u0434\u0443\u0435\u0442 \u0442\u0440\u0430\u043a\u0442\u043e\u0432\u0430\u0442\u044c \u043a\u0430\u043a limitation/falsification, \u0430 \u043d\u0435 \u043a\u0430\u043a \u0432\u0430\u043b\u0438\u0434\u0430\u0446\u0438\u044e female longevity biomarker.",
+  "criterion": "rho>=0.6; exact p<=0.10; positive>weak/null in >=4/6 tissues; not all weak/null predictions positive; transfer rho>detector rho",
+  "max_control_sex_auc": 1.0,
+  "median_control_sex_auc": 0.98083333335,
+  "min_control_sex_auc": 0.9080267559,
+  "positive_vs_weak_null_separation": 1.6657192707061768,
+  "strong_claim_allowed": false,
+  "tissues_with_positive_control_separation": 4,
+  "transfer_spearman_rho": 0.20519567041703082,
+  "treatment_detector_spearman_rho": -0.6668859288553501,
+  "weak_null_all_positive": true
+}

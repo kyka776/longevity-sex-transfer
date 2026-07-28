@@ -1,0 +1,62 @@
+{
+  "Gonadal": {
+    "control_reference": 8.362756729125977,
+    "feature_order_sha256": "a7631460d03aaef5e34c65b18f9053a18529f2c96c2c95d36ae3de93d13fd2ed",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 750,
+    "n_features": 608,
+    "seed": 20260729
+  },
+  "Inguinal": {
+    "control_reference": 6.356107234954834,
+    "feature_order_sha256": "9423745b5a3cfd4fc297e589dd7d07f765c598d2ad9ba5141ffd9010069d7bde",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 100,
+    "n_features": 762,
+    "seed": 20260729
+  },
+  "Kidney": {
+    "control_reference": 5.3222784996032715,
+    "feature_order_sha256": "bf9191db3985419b6f8113a24bbd1943fb0a5ec66b9c92e52b80e7bf28fcc1f3",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 500,
+    "n_features": 946,
+    "seed": 20260729
+  },
+  "Liver": {
+    "control_reference": 3.50178861618042,
+    "feature_order_sha256": "332cacc3c4e847c261019026bf1df24e657a7d14c3af45954c16aa5d37d937c3",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 500,
+    "n_features": 577,
+    "seed": 20260729
+  },
+  "Muscle": {
+    "control_reference": 7.873264789581299,
+    "feature_order_sha256": "1f88778153d1e857eedf4acbf11357393c94a07d022d4c9b852e7d68b2f533e1",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 200,
+    "n_features": 1048,
+    "seed": 20260729
+  },
+  "Plasma": {
+    "control_reference": 5.945291519165039,
+    "feature_order_sha256": "d8512bd96b01b29baadf85e2fdcec442cd9a99486b65b534ce29e96c2883bb7a",
+    "female_labels_seen": false,
+    "fit_sex": "male only",
+    "model_binary_committed": false,
+    "n_estimators": 200,
+    "n_features": 1038,
+    "seed": 20260729
+  }
+}

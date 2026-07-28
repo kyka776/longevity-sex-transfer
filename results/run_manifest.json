@@ -1,0 +1,28 @@
+{
+  "bootstrap": 2000,
+  "feature_permutations": 99,
+  "gate1": true,
+  "gate2": "LIMITATION_OR_FALSIFICATION",
+  "grid": [
+    100,
+    200,
+    300,
+    500,
+    750,
+    1000
+  ],
+  "label_permutations": 49,
+  "seed": 20260729,
+  "source_sha256": "ec7ad8b0e024ec65ca7c132e984f735a6f0e774204b38abe8ba0de7d0c49fb0c",
+  "status": "complete",
+  "versions": {
+    "matplotlib": "3.10.5",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.3",
+    "python": "3.12.13",
+    "scikit_learn": "1.7.1",
+    "scipy": "1.16.1",
+    "xgboost": "3.0.4"
+  }
+}

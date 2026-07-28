@@ -1,0 +1,19 @@
+{
+  "brain_available": false,
+  "doi": "10.1111/acel.14465",
+  "download_api": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12073903/supplementaryFiles?includeInlineImage=false",
+  "license": "CC BY 4.0",
+  "parser_version": "0.1.0",
+  "raw_data_committed": false,
+  "sha256": "ec7ad8b0e024ec65ca7c132e984f735a6f0e774204b38abe8ba0de7d0c49fb0c",
+  "source": "Greenfield et al. 2025 Appendix S2",
+  "tissues": [
+    "Plasma",
+    "Liver",
+    "Muscle",
+    "Kidney",
+    "Gonadal",
+    "Inguinal"
+  ],
+  "workbook_filename": "ACEL-24-e14465-s003.xlsx"
+}

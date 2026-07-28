@@ -1,0 +1,5 @@
+{
+  "n_permutations": 49,
+  "observed_spearman_rho": 0.20519567041703082,
+  "two_sided_monte_carlo_p": 0.72
+}

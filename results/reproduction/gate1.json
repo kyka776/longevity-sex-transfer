@@ -1,0 +1,13 @@
+{
+  "criterion": ">=80% positive tissue-intervention deltas and every intervention positive in >=4/6 tissues, matching the paper's qualitative NIT claim",
+  "intervention_spearman_rho": 0.0,
+  "passed": true,
+  "positive_fraction": 0.9666666666666667,
+  "positive_tissues_by_intervention": {
+    "17aE2": 6,
+    "Aca": 5,
+    "CR": 6,
+    "Cana": 6,
+    "Rapa": 6
+  }
+}

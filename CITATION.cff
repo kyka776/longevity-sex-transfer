@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this independent analysis, cite this software and its biological data sources."
+title: "Longevity metabolomics: frozen male-to-female transfer"
+type: software
+authors:
+  - name: "Kyka776"
+version: 0.1.0
+date-released: 2026-07-29
+license: MIT
+repository-code: "https://github.com/kyka776/longevity-sex-transfer"
+keywords:
+  - metabolomics
+  - longevity
+  - sex differences
+  - falsification
+preferred-citation:
+  type: software
+  title: "Longevity metabolomics: frozen male-to-female transfer"
+  authors:
+    - name: "Kyka776"
+  year: 2026
+  version: 0.1.0
+references:
+  - type: article
+    title: "Common and sex-specific effects of pharmacological and dietary interventions on the metabolome of mice"
+    authors:
+      - family-names: "Greenfield"
+        given-names: "Jennifer R."
+    year: 2025
+    doi: "10.1111/acel.14465"
+  - type: article
+    title: "Metabolomics-based machine learning reveals biomarkers of longevity intervention efficacy across tissues"
+    authors:
+      - family-names: "Bretton"
+        given-names: "B."
+    year: 2026
+    doi: "10.64898/2026.06.24.734388"
+
